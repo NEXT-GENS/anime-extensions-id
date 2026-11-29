@@ -7,7 +7,7 @@ import okhttp3.Request
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
 
-class ContohAnime : ParsedAnimeHttpSource() {
+class Anichin : ParsedAnimeHttpSource() {
 
     override val name = "Anichin"
     override val baseUrl = "https://anichin.moe/"
