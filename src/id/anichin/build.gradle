@@ -1,7 +1,9 @@
 ext {
     extName = 'Anichin'
-    extClass = '.anichin'
-    extVersionCode = 1
+    extClass = '.Anichin'
+    themePkg = 'animestream'
+    baseUrl = 'https://anichin.moe'
+    overrideVersionCode = 0
 }
 
 apply from: "$rootDir/common.gradle"
